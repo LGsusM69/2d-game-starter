@@ -1,0 +1,30 @@
+{
+  "IDLE": {
+    "fileName": "idle-full-sprite-sheet-transparent.png",
+    "fps": 12,
+    "directions": {
+      "NORTH_WEST": 0,
+      "WEST": 64,
+      "SOUTH_WEST": 128,
+      "SOUTH": 192,
+      "SOUTH_EAST": 256,
+      "EAST": 320,
+      "NORTH_EAST": 384,
+      "NORTH": 448
+    }
+  },
+  "WALK": {
+    "fileName": "walk-complete-sprite-sheet-transparent.png",
+    "fps": 8,
+    "directions":{
+      "NORTH_WEST": 0,
+      "WEST": 64,
+      "SOUTH_WEST": 128,
+      "SOUTH": 192,
+      "SOUTH_EAST": 256,
+      "EAST": 320,
+      "NORTH_EAST": 384,
+      "NORTH": 448
+    }
+  }
+}

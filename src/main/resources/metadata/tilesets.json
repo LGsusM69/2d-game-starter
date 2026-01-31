@@ -1,0 +1,33 @@
+
+{
+  "catacombs": {
+    "fileName": "catacombs/mainlevbuild.png",
+    "floors": {
+      "solidBrown0": {
+        "x": 736,
+        "y": 208
+      },
+      "solidBrown1": {
+        "x": 752,
+        "y": 208
+      },
+      "solidBrown2": {
+        "x": 736,
+        "y": 224
+      },
+      "solidBrown3": {
+        "x": 752,
+        "y": 224
+      },
+      "solidBrown4": {
+        "x": 736,
+        "y": 240
+      },
+      "solidBrown5": {
+        "x": 752,
+        "y": 240
+      }
+    },
+    "walls": {}
+  }
+}

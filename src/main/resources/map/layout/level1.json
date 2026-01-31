@@ -1,0 +1,15 @@
+{
+  "name": "catacombs",
+  "floor": [
+    ["solidBrown0", "solidBrown1", "solidBrown2", "solidBrown3", "solidBrown4", "solidBrown5", "solidBrown0", "solidBrown1", "solidBrown2", "solidBrown3", "solidBrown4", "solidBrown5", "solidBrown0", "solidBrown1", "solidBrown2", "solidBrown3", "solidBrown4", "solidBrown5", "solidBrown0", "solidBrown1"],
+    ["solidBrown0", "solidBrown1", "solidBrown2", "solidBrown3", "solidBrown4", "solidBrown5", "solidBrown0", "solidBrown1", "solidBrown2", "solidBrown3", "solidBrown4", "solidBrown5", "solidBrown0", "solidBrown1", "solidBrown2", "solidBrown3", "solidBrown4", "solidBrown5", "solidBrown0", "solidBrown1"],
+    ["solidBrown0", "solidBrown1", "solidBrown2", "solidBrown3", "solidBrown4", "solidBrown5", "solidBrown0", "solidBrown1", "solidBrown2", "solidBrown3", "solidBrown4", "solidBrown5", "solidBrown0", "solidBrown1", "solidBrown2", "solidBrown3", "solidBrown4", "solidBrown5", "solidBrown0", "solidBrown1"],
+    ["solidBrown0", "solidBrown1", "solidBrown2", "solidBrown3", "solidBrown4", "solidBrown5", "solidBrown0", "solidBrown1", "solidBrown2", "solidBrown3", "solidBrown4", "solidBrown5", "solidBrown0", "solidBrown1", "solidBrown2", "solidBrown3", "solidBrown4", "solidBrown5", "solidBrown0", "solidBrown1"],
+    ["solidBrown0", "solidBrown1", "solidBrown2", "solidBrown3", "solidBrown4", "solidBrown5", "solidBrown0", "solidBrown1", "solidBrown2", "solidBrown3", "solidBrown4", "solidBrown5", "solidBrown0", "solidBrown1", "solidBrown2", "solidBrown3", "solidBrown4", "solidBrown5", "solidBrown0", "solidBrown1"],
+    ["solidBrown0", "solidBrown1", "solidBrown2", "solidBrown3", "solidBrown4", "solidBrown5", "solidBrown0", "solidBrown1", "solidBrown2", "solidBrown3", "solidBrown4", "solidBrown5", "solidBrown0", "solidBrown1", "solidBrown2", "solidBrown3", "solidBrown4", "solidBrown5", "solidBrown0", "solidBrown1"],
+    ["solidBrown0", "solidBrown1", "solidBrown2", "solidBrown3", "solidBrown4", "solidBrown5", "solidBrown0", "solidBrown1", "solidBrown2", "solidBrown3", "solidBrown4", "solidBrown5", "solidBrown0", "solidBrown1", "solidBrown2", "solidBrown3", "solidBrown4", "solidBrown5", "solidBrown0", "solidBrown1"],
+    ["solidBrown0", "solidBrown1", "solidBrown2", "solidBrown3", "solidBrown4", "solidBrown5", "solidBrown0", "solidBrown1", "solidBrown2", "solidBrown3", "solidBrown4", "solidBrown5", "solidBrown0", "solidBrown1", "solidBrown2", "solidBrown3", "solidBrown4", "solidBrown5", "solidBrown0", "solidBrown1"],
+    ["solidBrown0", "solidBrown1", "solidBrown2", "solidBrown3", "solidBrown4", "solidBrown5", "solidBrown0", "solidBrown1", "solidBrown2", "solidBrown3", "solidBrown4", "solidBrown5", "solidBrown0", "solidBrown1", "solidBrown2", "solidBrown3", "solidBrown4", "solidBrown5", "solidBrown0", "solidBrown1"]
+  ],
+  "walls": []
+}
